@@ -1,0 +1,8 @@
+pyrogram
+tgcrypto
+dotenv
+qrcode
+pillow
+colorama
+google-generativeai
+google-genai
